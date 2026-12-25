@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Music Suite</title>
+<meta name="description" content="Free tools for practising and studying Indian classical music, in the browser.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#16171a);--card:light-dark(#fff,#202226);--ink:light-dark(#1d1f23,#ecebe8);
+--muted:light-dark(#62656c,#a9acb3);--line:light-dark(#dcd8d0,#3a3d44);--accent:light-dark(#2f3f9e,#9aa6f5);--sam:light-dark(#c2410c,#fb923c);--soft:light-dark(#8b90b8,#6d74a8)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:18px 14px 40px}
+h1{font-size:26px;line-height:1.1;margin:4px 0 6px}
+.lead{color:var(--muted);margin:0 0 16px;font-size:15px}
+.tools{display:grid;gap:14px}
+.tools a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;color:inherit;text-decoration:none}
+.tools a:hover{border-color:var(--accent)}.tools a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+svg{display:block;width:100%;height:56px;margin-bottom:12px}
+h2{font-size:20px;line-height:1.25;margin:0;color:var(--accent)}
+h2 small{font-size:13px;font-weight:600;color:var(--sam);border:1px solid var(--sam);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.tools p{margin:4px 0 0}
+.foot{color:var(--muted);font-size:14px;margin-top:20px}
+</style></head><body><main>
+<h1>Music Suite</h1>
+<p class="lead">Tools for practising and studying Indian classical music. Choose one to open it.</p>
+<div class="tools">
+<a href="/swaralab/">
+<svg viewBox="0 0 320 56" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M0 40H320" stroke="var(--sam)" stroke-width="1.5" vector-effect="non-scaling-stroke"/><path d="M0 40H42C56 40 56 26 70 26H104C120 26 120 12 136 12C146 12 146 17 152 12S160 17 166 12S174 12 180 12C200 12 204 32 222 32H250C264 32 266 40 280 40H320" stroke="var(--accent)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+<h2>Swara Lab</h2><p>Find the Sa of a recording, move it to a new Sa, and see the pitch curve.</p></a>
+<a href="/layalab/test/">
+<svg viewBox="0 0 320 56" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M30 52V30M50 52V22M70 52V34M90 52V26M110 52V32M130 52V20M150 52V34M190 52V28M210 52V22M230 52V34M250 52V26M270 52V32M290 52V20M310 52V34" stroke="var(--soft)" stroke-width="4" vector-effect="non-scaling-stroke"/><path d="M10 52V6M170 52V6" stroke="var(--sam)" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
+<h2>Layalab <small>Test version</small></h2><p>Find the laya and the cycle, mark the sam, and fill in the matras of the whole recording.</p></a>
+<a href="/swaralab/cleanup/">
+<svg viewBox="0 0 320 56" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M0 28L6 14L12 44L18 20L24 48L30 10L36 40L42 16L48 46L54 12L60 42L66 20L72 50L78 8L84 38L90 18L96 46L102 14L108 40L114 20L120 44L126 16L132 38L138 22L144 38L150 22L160 28" stroke="var(--soft)" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M160 28C170 8 180 8 190 28S210 48 220 28S240 8 250 28S270 48 280 28S300 8 320 28" stroke="var(--accent)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+<h2>Clean-up</h2><p>Reduce hum, clicks and hiss in old recordings.</p></a>
+</div>
+<p class="foot">Your recordings stay on your device. Nothing is uploaded.</p>
+</main></body></html>
